@@ -57,12 +57,14 @@ The backend exposes `POST /ai/chat` and `GET /ai/history?session_id=...`. The fr
 XanderBot/
 ├── README.md
 ├── .gitignore                       # Repository-wide exclusions
+├── docs/project_documentation.md    # Detailed implementation guide
 ├── backend/
 │   ├── .env.example                 # Backend configuration template
 │   ├── .python-version              # Python version for uv
 │   ├── .gitignore                   # Backend exclusions
 │   ├── main.py                      # FastAPI application and startup
 │   ├── pyproject.toml               # Python dependencies
+│   ├── requirements.txt             # Export of locked Python dependencies
 │   ├── uv.lock                      # Locked Python dependencies
 │   ├── core/
 │   │   ├── settings.py              # Configuration and data paths
@@ -226,9 +228,11 @@ Run frontend checks from `frontend`:
 ```powershell
 npm run lint
 npm run typecheck
-npm test
 npm run build
+npm test
 ```
+
+The proxy tests start the production Next.js server, so run the build first.
 
 ## Troubleshooting
 

@@ -63,7 +63,7 @@ The supplied knowledge text file is empty. Add paragraphs before attempting inge
 
 ## Running and checking
 
-Follow the root README for installation and the two development processes. From `backend/`, run `uv run python -m unittest discover -s tests` for the offline tests. They use a fake model and temporary storage. From `frontend/`, run `npm run typecheck`, `npm run lint` and `npm test` for frontend checks.
+Follow the root README for installation and the two development processes. From `backend/`, run `uv run python -m unittest discover -s tests` for the offline tests. They use a fake model and temporary storage. From `frontend/`, run `npm run typecheck`, `npm run lint`, `npm run build` and `npm test` for frontend checks. The proxy tests require the production build.
 
 The frontend proxy waits up to 180 seconds. If a request times out, reload the history before sending it again because the backend may have completed the turn.
 
